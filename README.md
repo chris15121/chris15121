@@ -1,8 +1,6 @@
 ## Hi there 👋
-
-<!--
-**chris15121/chris15121** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+[![MasterHead](https://tse1.mm.bing.net/th/id/OIP.fKy1JHfpciF-tywxpjiZZAHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3)](your GitHub link)
+#
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -13,4 +11,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+#
+<img align="left" alt="Coding" width="100" height="100" src="https://media1.giphy.com/media/f9k1tV7HyORcngKF8v/source.gif">
