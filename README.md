@@ -1,5 +1,5 @@
 # 👋 Hi, I’m **Christian Paul Mondragon**
-### 🚀 Computer Engineering Student | HCI Track
+### 🚀 Computer Engineering Student
 
 <p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" alt="Computer Engineering Animation">
@@ -14,11 +14,10 @@
 - 💡 Computer Engineering student with interest in **system design, usability, and interaction**
 - 🎨 Currently learning how to **apply visual and interaction design principles**
 - 👯 Open to collaborating on **academic projects** and **beginner-friendly open-source work**
-- 🧠 Strengthening skills in **programming, algorithms, and human-centered computing**
 
 ---
 
-## 🛠️ Technologies I Enjoy Working With
+## 🛠️ I love working with
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
@@ -38,7 +37,7 @@
 ## 🔗 Let’s Connect
 
 <p align="center">
-  <a href="YOUR_INSTAGRAM_PROFILE_URL">
+  <a href="https://www.instagram.com/frozti_zen/#">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
   <a href="https://www.facebook.com/christianpaul.mondragon.31">
