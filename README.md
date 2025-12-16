@@ -1,35 +1,57 @@
-## Hi there 👋
-[![MasterHead](https://i.gifer.com/436b.gif)](https://github.com/chris15121)
+# 👋 Hi, I’m **Christian Paul Mondragon**
+### 🚀 Computer Engineering Student | HCI Track
 
-## 🚀 Christian Paul Mondragon
-#### 💡 Computer Engineering Student 
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" alt="Computer Engineering Animation">
+</p>
+
 ---
+
 ## 🎯 About Me
 
+> *Building strong fundamentals today to engineer smarter and more usable systems tomorrow.*
 
-- 👯 I’m looking to collaborate on **academic projects** or any **beginner-friendly open-source** tasks.
+- 💡 Computer Engineering student with interest in **system design, usability, and interaction**
+- 🎨 Currently learning how to **apply visual and interaction design principles**
+- 👯 Open to collaborating on **academic projects** and **beginner-friendly open-source work**
+- 🧠 Strengthening skills in **programming, algorithms, and human-centered computing**
+
 ---
-## I love working with
-<p align="left">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++ Badge">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge">
+
+## 🛠️ Technologies I Enjoy Working With
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 </p>
 
 ---
-## 🔗 Let's Connect!
 
-Connect with me here to network and see what I'm up to:
+## 🌱 What I’m Currently Doing
 
-<p align="left">
-  <a href="YOUR_LINKEDIN_PROFILE_URL" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile">
+- 🖥️ Learning **Human–Computer Interaction (HCI)** concepts
+- 🕶️ Currently taking **CPE 411 – Interactive Extended Reality**
+- 🎯 Applying **design principles** such as hierarchy, balance, contrast, and usability
+
+---
+
+## 🔗 Let’s Connect
+
+<p align="center">
+  <a href="YOUR_INSTAGRAM_PROFILE_URL">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
-  <a href="YOUR_INSTAGRAM_PROFILE_URL" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Profile">
-  </a>
-  <a href="YOUR_FACEBOOK_PROFILE_URL" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Profile">
+  <a href="https://www.facebook.com/christianpaul.mondragon.31">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
   </a>
 </p>
 
-<img align="left" alt="Coding" width="100" height="100" src="https://media1.giphy.com/media/f9k1tV7HyORcngKF8v/source.gif">
+---
+<p align="center">
+  <img src="https://media1.giphy.com/media/f9k1tV7HyORcngKF8v/source.gif" width="120">
+</p>
+---
+
+<p align="center">
+  <strong>✨ Always learning. Always designing. Always building. ✨</strong>
+</p>
